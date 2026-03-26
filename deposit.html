@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Deposit</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      color: white;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 20px;
+      margin-top: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      margin-top: 12px;
+      border-radius: 12px;
+      border: none;
+      background: #2b2b2b;
+      color: white;
+      font-size: 15px;
+    }
+
+    input:focus {
+      outline: none;
+      box-shadow: 0 0 8px #555;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 15px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(90deg, #4facfe, #00f2fe);
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .qr-box {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .qr-box img {
+      width: 220px;
+      border-radius: 15px;
+      margin-top: 10px;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #aaa;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2>💰 Deposit Funds</h2>
+
+  <div class="card">
+    <h3>Enter Details</h3>
+
+    <input type="number" placeholder="Enter Amount (₹)">
+    <input type="text" placeholder="Transaction ID">
+
+    <button>Submit Deposit</button>
+  </div>
+
+  <div class="card qr-box">
+    <h3>Scan & Pay</h3>
+
+    <!-- 👇 TERA QR -->
+    <img src="qr.png">
+
+    <p class="note">Scan this QR and complete payment</p>
+  </div>
+
+</div>
+
+</body>
+</html>

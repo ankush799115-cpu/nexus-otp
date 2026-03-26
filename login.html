@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+ <!DOCTYPE html>
+<html>
+<head>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nexus Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    }
+
+    .card {
+      width: 90%;
+      max-width: 330px;
+      background: rgba(255,255,255,0.07);
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      color: white;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    }
+
+    h2 {
+      margin-bottom: 15px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      margin-top: 12px;
+      border-radius: 12px;
+      border: none;
+      background: rgba(255,255,255,0.1);
+      color: white;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 15px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+      color: white;
+      font-weight: bold;
+    }
+
+    .switch {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #ccc;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <h2 id="title">🔐 Login</h2>
+
+  <input id="user" placeholder="Username">
+  <input id="pass" type="password" placeholder="Password">
+
+  <button onclick="submit()">Continue</button>
+
+  <div class="switch" onclick="toggle()">
+    Don't have account? Register
+  </div>
+
+</div>
+
+<script>
+
+let isLogin = true;
+
+function toggle(){
+  isLogin = !isLogin;
+  document.getElementById("title").innerText = isLogin ? "🔐 Login" : "📝 Register";
+  document.querySelector(".switch").innerText = isLogin 
+    ? "Don't have account? Register" 
+    : "Already have account? Login";
+}
+
+function submit(){
+  var u = document.getElementById("user").value;
+  var p = document.getElementById("pass").value;
+
+  if(u=="" || p==""){
+    alert("Fill all fields");
+    return;
+  }
+
+  if(isLogin){
+    if(localStorage.getItem("user")==u && localStorage.getItem("pass")==p){
+      localStorage.setItem("login","true");
+      window.location.href="index.html";
+    } else {
+      alert("Wrong login");
+    }
+  } else {
+    localStorage.setItem("user",u);
+    localStorage.setItem("pass",p);
+    localStorage.setItem("login","true");
+    window.location.href="index.html";
+  }
+}
+
+</script>
+
+</body>
+</html>

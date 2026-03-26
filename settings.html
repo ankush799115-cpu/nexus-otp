@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>Settings</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+
+    .container {
+      padding: 15px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      border-radius: 20px;
+      margin-top: 15px;
+    }
+
+    .label {
+      font-size: 13px;
+      color: #ddd;
+      margin-top: 10px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border-radius: 10px;
+      border: none;
+      background: rgba(255,255,255,0.08);
+      color: white;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 13px;
+      margin-top: 15px;
+      border-radius: 12px;
+      border: none;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .logout {
+      background: linear-gradient(90deg, #ff416c, #ff4b2b);
+      color: white;
+      box-shadow: 0 0 15px rgba(255,75,43,0.5);
+    }
+
+    .info {
+      font-size: 12px;
+      color: #ccc;
+      margin-top: 8px;
+    }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2>⚙️ Account Settings</h2>
+
+  <div class="card">
+    <h3>👤 Profile Details</h3>
+
+    <div class="label">Username</div>
+    <input type="text" value="ankush123">
+
+    <div class="label">Telegram Username</div>
+    <input type="text" value="@ankush_op">
+
+    <div class="label">Email</div>
+    <input type="text" value="Not Added">
+
+    <p class="info">Keep your profile updated for better experience.</p>
+  </div>
+
+  <div class="card">
+    <h3>ℹ️ Account Info</h3>
+
+    <p class="info">• Secure platform with fast OTP services.</p>
+    <p class="info">• Payments are verified before activation.</p>
+    <p class="info">• Contact support for help.</p>
+  </div>
+
+  <!-- 🔴 LOGOUT BUTTON -->
+  <button class="btn logout" onclick="logout()">🚪 Logout</button>
+
+</div>
+
+<div class="bottom-nav">
+  <div onclick="location.href='index.html'">🏠 Home</div>
+  <div onclick="location.href='deposit.html'">💰 Deposit</div>
+  <div>⚙️ Settings</div>
+</div>
+
+<script>
+function logout() {
+  alert("Logged out successfully");
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

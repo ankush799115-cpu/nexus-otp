@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>Nexus OTP</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script>
+    if(localStorage.getItem("login")!="true"){
+      window.location.href="login.html";
+    }
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+
+    .container { padding: 15px; }
+
+    .card, .plan {
+      background: rgba(255,255,255,0.05);
+      padding: 18px;
+      border-radius: 18px;
+      margin-top: 15px;
+    }
+
+    .btn {
+      padding: 12px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+      color: white;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      display: flex;
+      justify-content: space-around;
+      padding: 10px;
+    }
+
+    .active {
+      color: lightgreen;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🚀 Nexus OTP</h2>
+
+<div class="card">
+  <h3>Balance: ₹0</h3>
+  <p id="activePlan">Active Plan: None</p>
+</div>
+
+<div class="card">
+  <h3>📢 Purchase Any Plan</h3>
+</div>
+
+<!-- PLAN 1 -->
+<div class="plan">
+  <h3>🔥 Basic Plan ₹199</h3>
+  <p>✔ Only 3 Account SMS Access</p>
+  <button class="btn" onclick="buyPlan(199)">🔒 Buy to Unlock</button>
+  <div id="p199"></div>
+</div>
+
+<!-- PLAN 2 -->
+<div class="plan">
+  <h3>⚡ Pro Plan ₹299</h3>
+  <p>✔ WhatsApp Unlimited Accounts</p>
+  <button class="btn" onclick="buyPlan(299)">🔒 Buy to Unlock</button>
+  <div id="p299"></div>
+</div>
+
+<!-- PLAN 3 -->
+<div class="plan">
+  <h3>💎 Premium Plan ₹350</h3>
+  <p>✔ All SMS Access</p>
+  <button class="btn" onclick="buyPlan(350)">🔒 Buy to Unlock</button>
+  <div id="p350"></div>
+</div>
+
+</div>
+
+<div class="bottom-nav">
+  <div onclick="location.href='index.html'">🏠 Home</div>
+  <div onclick="location.href='deposit.html'">💰 Deposit</div>
+  <div onclick="location.href='settings.html'">⚙️ Settings</div>
+</div>
+
+<script>
+
+function buyPlan(amount){
+  localStorage.setItem("amount", amount);
+  localStorage.setItem("plan", amount);
+  window.location.href="deposit.html";
+}
+
+window.onload = function(){
+  var plan = localStorage.getItem("plan");
+
+  if(plan=="199"){
+    document.getElementById("p199").innerHTML="✅ Active";
+    document.getElementById("activePlan").innerText="Active Plan: Basic ₹199";
+  }
+
+  if(plan=="299"){
+    document.getElementById("p299").innerHTML="✅ Active";
+    document.getElementById("activePlan").innerText="Active Plan: Pro ₹299";
+  }
+
+  if(plan=="350"){
+    document.getElementById("p350").innerHTML="✅ Active";
+    document.getElementById("activePlan").innerText="Active Plan: Premium ₹350";
+  }
+}
+
+</script>
+
+</body>
+</html>
